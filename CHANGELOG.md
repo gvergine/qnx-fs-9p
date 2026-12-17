@@ -10,6 +10,8 @@ behaviour bump the minor version, fixes bump the patch version.
 The version itself is set in one place, `CMakeLists.txt`; see the Developer
 Guide, "Making a release".
 
+## [Unreleased]
+
 ## [0.1.0] - 2026-12-17
 
 First release.
